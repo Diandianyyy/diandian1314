@@ -1873,6 +1873,40 @@ SHA1: 79445935ca4ec363cc0377ee09d2919da7fedc42
 SHA256: ba108edb457ff0e8925bdb1bf78e38cf753f9ff10a986a1ba0f1c5af5f635fa8
 Filename: cloud/3SQ6sCfl3P8BDmfdmxXoNkMuE5srhsWzQEKKBaFvh9Q=:0/file/移动云ipa库/debs/xyz.cypwn.akara.rootless_2.0.2k_iphoneos-arm64e.deb
 
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 2376
+Size: 465540
+MD5sum: 441518bae2f9f726ca022933c014c58b
+SHA1: 40ee08c65878a95e9de4f800c02d8bfafe32eb57
+SHA256: 11e7c865d10991f04caba84f003a29768732916d120233130224c3de804d7de6
+Filename: cloud/pqGUnJQu8Tqgsh8DAuM9bZOFiC1EMMmZ5GcMqcbe21Q=:0/file/移动云ipa库/debs/全局水印Lite-RootHide.deb
+
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 2392
+Size: 464276
+MD5sum: 0ef104dd58ed2180c6c4488cbf8d2186
+SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
+SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
+Filename: cloud/FV3l3qwazM_dOYxTbRcORVYqep5icjBPtQ1pEENZUzY=:0/file/移动云ipa库/debs/全局水印Lite-RootLess.deb
+
 Package: com.taoxi.ccrescale
 Name: 控制中心缩放
 Description: 整体缩放控制中心并保持原比例居中显示
