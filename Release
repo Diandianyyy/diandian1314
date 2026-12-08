@@ -8,10 +8,10 @@ Components: main
 Description: 个人越狱插件源（暂未添加插件）
 SileoFeatured: https://Diandianyyy.github.io/diandian1314/sileo-featured.json
 Priority: -999999
-Date: Wed, 02 Dec 2026 00:40:34 GMT
+Date: Tue, 08 Dec 2026 20:52:41 GMT
 SHA256:
- 1f4bbfcc3d239f384f46947b7e4c5191d1482b924bda8587810b0980d7f57ee6            78666 Packages
- 55d5bfd39d32276bd92f261733d6323fe241239b742760cf11c0385b9e9b0490            23100 Packages.bz2
- 8eaf56f8bb468107081cb633870cec2f8c2ab8618735999ed30b701d7baf5660            25976 Packages.gz
- d2d3857b6099bf91aa643b310bdf23ae260369d4a20f8116890d61e240185548            22408 Packages.xz
- cb491c5330f9b2e3b3b1464cf3656f317eb94ee184cd5b692fe8ad4449aefac7            25735 Packages.zst
+ 73e36675fd1cb0c6b8db0eede55629efd039cb690f5a42cd892b271b0f01b3d3            81124 Packages
+ 8d9013e58efa08e75e86bdb3d918bc37e505af242f2772907e68a8517e1da5e7            23849 Packages.bz2
+ 675fe7a247f501cb0e0ae63cc67ce10f798ef18c613a6b6de4b39147e501a1aa            26878 Packages.gz
+ 0ae4b6a1702b1cbae547a7cb0a4960c0e5396bab36b8588f93a075eb1154b97b            23168 Packages.xz
+ f6d1a32a1b5fcec74c9a772adca84deafe7cc170d44d7d0d7c74cecef04905f0            26599 Packages.zst

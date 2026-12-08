@@ -123,6 +123,40 @@ SHA1: 905256bb99033ae608d042e57bb890bfbc480717
 SHA256: 71717a7158f2ed08ad618285d4116457c1922ac52616711383f18b2393040acc
 Filename: cloud/ZtE5kfL2DMihPYiCH8xkEpSsfPbk4SF5mBGqDWFoV-0=:0/file/移动云ipa库/debs/STTool_4.7.0.30_全屏水印-arm64.deb
 
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.0
+Installed-Size: 556
+Size: 265818
+MD5sum: a23302d0a7fbeff09a344f5475871f19
+SHA1: 92a97415b612a4b2760a48a2f03eeffd580d1afe
+SHA256: bcf466563a0499aa72f2f6fb9ada95075a05f88a1ccb513c3d29683fdee7dc83
+Filename: cloud/HzY-U-Eugn6QfHU4HTppMXzKNFuJ6kBEmb2j54jsMIE=:0/file/移动云ipa库/debs/VPN-Switch_3.0_RootHide.deb
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按展开列表切换，支持上下滑动与动效。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 556
+Size: 212138
+MD5sum: f409172767297d8df49dedc0178b6522
+SHA1: e0db9307a5796b9cb890041b06bb34328e7a2541
+SHA256: d0aa3fb814fc189836fdde476ef6aba3332aa64e6019b6d98b33636d6ecbb6af
+Filename: cloud/J4GR_PP4BUmMppsXQhpee_EhDzJiQmu4Zd1ml7o780M=:0/file/移动云ipa库/debs/VPN-Switch_3.0_Rootless.deb
+
 Package: com.yechen.ccplayer
 Section: Tweaks
 Installed-Size: 2048
@@ -412,6 +446,26 @@ MD5sum: 3c476b40c1cdf157d687351523037324
 SHA1: 5a5e2fe6434b1f882acb2f482759db056f21a08b
 SHA256: 0ae7c5622f33f70d3f16f99e3f32824a003092ed35dd8ad94a57880e0d13dff4
 Filename: cloud/FCOJVcrM3EB_R_r3hRqV3a60KHUveONhhJ-yQrrtsVE=:0/file/移动云ipa库/debs/com.diandian.chajianjieshao_0.1_iphoneos-arm64.deb
+
+Package: com.doimty.vedette
+Name: Vedette
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Maintainer: doimty
+Author: udevs
+Section: Tweaks
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Architecture: iphoneos-arm64e
+Version: 1.1.14-9
+Installed-Size: 1548
+Size: 284656
+MD5sum: 3e9b40ceda29cb0147b0392412b2ffba
+SHA1: 180a3c76a46b0182a2cf00430ea9ece9b055a407
+SHA256: 562a3a814f672465c272f35e9c6cdd67e7620f12b006b4298499eaed255df501
+Filename: cloud/YWsxStPK-xBra5-Ci9cVMt_kDyo99dzDD4PnG5y7YLg=:0/file/移动云ipa库/debs/com.doimty.vedette_1.1.14-9_iphoneos-arm64e.deb
 
 Package: com.hang.ccbackground
 Name: 控制中心背景自定义
