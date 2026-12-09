@@ -1053,6 +1053,414 @@ SHA1: afbe3e4bfeb4f51b2d7b47744b0f14c9ff78b292
 SHA256: a065e673bc600f07837af2dd7175c37ee5fbe0235fe89e80b9e735b647ff6ac5
 Filename: cloud/_hLSi9hil5A4uaz9R7kmTHf55c2uX0qXZRHJhxzbdRM=:0/file/移动云ipa库/debs/com.wkk.copylogx_1.2-3_iphoneos-arm64e.deb
 
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64
+Version: 1.0-5
+Installed-Size: 1504
+Size: 218338
+MD5sum: 8952bd21883f11eb610fb961d99dc011
+SHA1: 563b2467bb871ed266f4a869fb900b897a5d741d
+SHA256: 3e7cf7d97f742b077b7bea2e6a1b8edc104f86feea0e5b6c297c0bc57617a06c
+Filename: cloud/8GNWrvIsCZHGvy1R0xfqNHQ5CfViUQlum_XOmMmoOpI=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-5_iphoneos-arm64(1).deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Installed-Size: 1504
+Size: 214944
+MD5sum: c139ec79bffd6674f5ee2e0f9512c108
+SHA1: d3035a585fcf48944d4ddb492853b29ff5e1e648
+SHA256: f552a398d2dcf8a5c3ddd858f41bb0c93146af4bcb9ed1766815ee83dd79b0a2
+Filename: cloud/oD1rcAsaesLzOj7K7x8MyWdcVbnD5nlk4F23LzWrajk=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-5_iphoneos-arm64e(1).deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64
+Version: 1.0-6
+Installed-Size: 1520
+Size: 217472
+MD5sum: aa037d0c844162872b8bb65562350ad0
+SHA1: ade8d8b2c2882d13fa259ad7681c780d103e4505
+SHA256: 75500dc8f2f4cdfa71c582b272b80984cbf61dc7decad04e8e21ab9139119a47
+Filename: cloud/zd0VVJMPTy-DOEajfNdPjslezbFxZU0bMeoF55F5XIY=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-6_iphoneos-arm64(1).deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.0-6
+Installed-Size: 1504
+Size: 215786
+MD5sum: 232501fcf0df12d13dec9e97d32cea63
+SHA1: 3318dbe818d141f5d53194894ca40c156e22e016
+SHA256: 6710f3b51fce06af41a447ea3a206571c0eec91ad78336dffecea19594f55021
+Filename: cloud/P3CSG0oV6NYU9j2gJow0DC3lPPBOwYeypJJkMXZiZtM=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-6_iphoneos-arm64e(1).deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64
+Version: 1.0-7
+Installed-Size: 1520
+Size: 219014
+MD5sum: 2d9d6ced1b558d81d1420fb4d87b99a1
+SHA1: 3e96eabf03b0ce9d7c1ad55ea2dbdae00d6da10e
+SHA256: 70e65ff7f63678f410d6544c88a135afbbbf989f40217189983ed86bfc4e86ac
+Filename: cloud/OUdJ6BC1jYv_TUqfijy5TjsFg5drF4Sj0vnqnHW86oQ=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-7_iphoneos-arm64.deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.0-7
+Installed-Size: 1504
+Size: 217756
+MD5sum: 433bd5b79a6d6dd41c8fd14465c66c5a
+SHA1: acb1744695199570da2770556147660fc9b5376a
+SHA256: 203457bdc6b646aaaf98c77115fab1bdca1455f8622a7a043083c30a4d3a41be
+Filename: cloud/BhqNuma846SwmujrtQn0g9jzMRGOYAnaIiwTwr6rIhE=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-7_iphoneos-arm64e.deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64
+Version: 1.0-8
+Installed-Size: 1668
+Size: 246976
+MD5sum: fd2ee8d1b4927ba76d9270ca17c19d57
+SHA1: e007055ca9173dbe1171058ce48b8eff6ce6603c
+SHA256: e290af6f6d3ed9fcae5b474c6840d1fad9ac2ec3e6ccc5a6201831cf7bd59bcb
+Filename: cloud/vOOvQBRUs7YU5AR1nssaJCziauf1D5Xet9UkYbdsQC4=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-8_iphoneos-arm64.deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: 电话短信拦截与录音。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.0-8
+Installed-Size: 1668
+Size: 243506
+MD5sum: 27fdf7c043cff77c46491bd379bb735f
+SHA1: 2f1a63c059c3344a8f9417404b9d6677d418c3f0
+SHA256: cd5b9e6cc342a5176e9d25bccde3e9e39a9fee347a4c02b74f5406e4df9571fa
+Filename: cloud/hBzQqpG0NLOMxZlauVRFWMGoTjXlKekmnSGLctvbxAc=:0/file/移动云ipa库/debs/com.wkk.dialguardx_1.0-8_iphoneos-arm64e.deb
+
+Package: com.wkk.driftx
+Name: DriftX
+Description: 桌面锁屏动效。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0-5
+Installed-Size: 640
+Size: 74896
+MD5sum: f6ecf87521155fd51a1cbf109d30b9c2
+SHA1: c2f13b268feecf9a5965abb8785834ae5d4c7822
+SHA256: d358dfc312bea9fb477bffb9635cf597eee138aa0b09f334517082b2aaf6961b
+Filename: cloud/WdMyzCnAp6wbpEkHjNc-k4cP-rq2XEegm0DFFaUEs7E=:0/file/移动云ipa库/debs/com.wkk.driftx_1.0-5_iphoneos-arm64.deb
+
+Package: com.wkk.driftx
+Name: DriftX
+Description: 桌面锁屏动效。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Installed-Size: 640
+Size: 74856
+MD5sum: 6bfe3a1d5e07e152362bd336baf5b73d
+SHA1: ede75208206499031a28dcb785cab5fb5bd179c7
+SHA256: 48199d65dd688105e88739028186109fa7137bce5a9242d8e9e549948bba5d0a
+Filename: cloud/OSJRAjTQGTErG4laBysuHbMiCQTtWhXfRmfYDiUOER0=:0/file/移动云ipa库/debs/com.wkk.driftx_1.0-5_iphoneos-arm64e.deb
+
+Package: com.wkk.driftx
+Name: DriftX
+Description: 桌面锁屏动效。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0-7
+Installed-Size: 656
+Size: 75362
+MD5sum: 7cf754e85063c9a638e670a123e06bce
+SHA1: 9534da8152063f5ab39ed26d02dfe9acc97b004c
+SHA256: bf5d4df1a939ddc11318fff494e6bcbc0babd888d2e97acb78c9819c0ffb0807
+Filename: cloud/90SwaFAMVSYa9EU0DZsS-fLs3NHzeqLbl4OEHLIp21E=:0/file/移动云ipa库/debs/com.wkk.driftx_1.0-7_iphoneos-arm64.deb
+
+Package: com.wkk.driftx
+Name: DriftX
+Description: 桌面锁屏动效。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-7
+Installed-Size: 656
+Size: 75446
+MD5sum: ca4e4ea001a0d4b56215e6d597f35f9e
+SHA1: 943656a99c133424da08f9d0f21e7cbb430f5c24
+SHA256: ab466365b3ecd3530f57ce8e1096bf086e346e9ad184cc576e785b2e97a6623c
+Filename: cloud/PX0aAG5q6BmCTfOby1qe1KEBLmzqHjiNDDGPtNbl-V8=:0/file/移动云ipa库/debs/com.wkk.driftx_1.0-7_iphoneos-arm64e.deb
+
+Package: com.wkk.dyyyglasstabbar
+Name: DYYYGlassTabBar
+Description: cool
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Installed-Size: 240
+Size: 28056
+MD5sum: e5660e1fa9deabb9b498038eea231186
+SHA1: e7b9fc47ff0fddc410323cb9faca0df0f5e609a9
+SHA256: 5f2fff791a6c4341bcb0109fd4b71d24e39ef00a628988e7155bcbc306da54f5
+Filename: cloud/mwMpypM2eXucIBK4srGvxj6yqQW4srTFBPBhA8UGGQo=:0/file/移动云ipa库/debs/com.wkk.dyyyglasstabbar_1.0-1_iphoneos-arm64.deb
+
+Package: com.wkk.dyyyglasstabbar
+Name: DYYYGlassTabBar
+Description: cool
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Installed-Size: 240
+Size: 27942
+MD5sum: 7ca2c465ef8da636c4bb7b9b9e6a5d21
+SHA1: 3e2b8ad94e859046bed002cbe34c8bbd2cffd29a
+SHA256: d13faa048cbd71745d73f63c06f56bf5bfdd362465972ac610565871d94d66a9
+Filename: cloud/ixAs4I5COYTKxUUS4pa78uJo9kJjCU89T26Mt-6o3ng=:0/file/移动云ipa库/debs/com.wkk.dyyyglasstabbar_1.0-1_iphoneos-arm64e.deb
+
+Package: com.wkk.dyyyglasstabbar
+Name: DYYYGlassTabBar
+Description: cool
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0-2
+Installed-Size: 240
+Size: 31172
+MD5sum: 724d716fad5e487650c2047fcafa096d
+SHA1: 37d36db06a9e0677d083f83f54e019f680268e52
+SHA256: 9966913133a72ec27a105a2974689256e97a40ce20e5e3b1d9bff5b622ac80ae
+Filename: cloud/I8vX4tIJ8SHoPs4qdf3J6euU0auNW8VTjDN0UPEuJeY=:0/file/移动云ipa库/debs/com.wkk.dyyyglasstabbar_1.0-2_iphoneos-arm64.deb
+
+Package: com.wkk.dyyyglasstabbar
+Name: DYYYGlassTabBar
+Description: cool
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0-2
+Installed-Size: 240
+Size: 31160
+MD5sum: 37045076dc91d9c030b45e50ddd9fec3
+SHA1: 0602853cb47ed51b6b13ca9e9369bfbc3889e1fa
+SHA256: 10d34408517841b6fd3367027a99022e8e637d33eb210e71b53c4bd625b5b0f8
+Filename: cloud/-_gb35B2tFFpVgY7IJ3WnwUaXyoJp6QRaFvY7fDSY30=:0/file/移动云ipa库/debs/com.wkk.dyyyglasstabbar_1.0-2_iphoneos-arm64e.deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: 液态玻璃而已。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Version: 2.0-8
+Installed-Size: 7664
+Size: 2620770
+MD5sum: 4f35eb5e2b9058475e1f05c30e354a08
+SHA1: 579c9db70542151a77773a82808a961c74af7708
+SHA256: 2ed69b2180a2099b10da7fa8bd1fd8deb40ec8e67343531301806cc6d81fbfe5
+Filename: cloud/nVDVhhkMdnrZJ3grk0Jyhbd6fv_-8EshJYS132PpUYw=:0/file/移动云ipa库/debs/com.wkk.glasssuitex_2.0-8_iphoneos-arm64(4).deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: 液态玻璃而已。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 2.0-8
+Installed-Size: 7696
+Size: 2629524
+MD5sum: 5658f5983fb13590892c66e2618d7d8d
+SHA1: c947b28bdbe663432fe66722010542f1f9580397
+SHA256: dc0a9e4fa56dfca3dcdff1c16aa94e7eb3ff96e8aaa6d072632ba68bcc7cf550
+Filename: cloud/i3LmBvTsjYVEi7eAtekvRDrep8g4qZdSNaZxtlp8t-U=:0/file/移动云ipa库/debs/com.wkk.glasssuitex_2.0-8_iphoneos-arm64e(4).deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: 液态玻璃而已。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Version: 2.0-9
+Installed-Size: 7700
+Size: 2641916
+MD5sum: 76ca54d274e5e99b6e87972047d0c800
+SHA1: f97cf765f5f0b1b9df1c3e849953e5dc161d9f29
+SHA256: 9db5c8dffa372cb708f1468f77eef445cd96ab3af7a78008dc737ce6d4dbbed0
+Filename: cloud/xa0aQmF2DIeGmKXKA6FbEhYEYzzWmdgFKg2AmQ1lcKk=:0/file/移动云ipa库/debs/com.wkk.glasssuitex_2.0-9_iphoneos-arm64(2).deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: 液态玻璃而已。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 2.0-9
+Installed-Size: 7732
+Size: 2649464
+MD5sum: 1ed4165db93eb0923bc1e2ce845e3406
+SHA1: 4cf5fe69207f5e3cf6b21f17f5a332ae951828e2
+SHA256: 05819987e66ce747139179d85d8c22ce17e6495107740fdbecf8f4f35d617ccc
+Filename: cloud/qffrHhemLyZvlrkIXOhBecTMzmGLyKP0tgJkNLsw9ns=:0/file/移动云ipa库/debs/com.wkk.glasssuitex_2.0-9_iphoneos-arm64e(2).deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: 液态玻璃而已。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Version: 2.1-0
+Installed-Size: 7732
+Size: 2642668
+MD5sum: 636212fbb5f6b4e5f265cddb7d50ff78
+SHA1: b7ea2a39f99a26de94d476e853963c3c224dd623
+SHA256: 9a2a91341c8b4a9dc12189e66799e9924c9ee77cbe2642fc97e8ac543187d1df
+Filename: cloud/QDCUjKsCPI92GJRIQvgJwMmZrX9C0VK3HBn_t3h8ULc=:0/file/移动云ipa库/debs/com.wkk.glasssuitex_2.1-0_iphoneos-arm64.deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: 液态玻璃而已。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 2.1-0
+Installed-Size: 7764
+Size: 2646114
+MD5sum: 6591332edc7abf428b428c5861b96894
+SHA1: c44bd2600c26b5b924e52659bcabca21cd3db380
+SHA256: 8bdaa2c503747e19d87fa1aabd6e33f19e73aecef0ef70783f4d8ad311602e7f
+Filename: cloud/52sAr6GDdYQpB7A8zJXFcI8tbgPc68plcVcB6kEG1Xk=:0/file/移动云ipa库/debs/com.wkk.glasssuitex_2.1-0_iphoneos-arm64e.deb
+
+Package: com.wkk.islandstayx
+Name: IslandStayX
+Description: 消息常驻上岛，一切从简。（仅适用于灵动岛设备）
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 1.1-3
+Installed-Size: 656
+Size: 136088
+MD5sum: 76c20f5b2a4a265647a61f0d1a037aba
+SHA1: d423b1c1c7d35bd2005dc27ab59690c5b69c40f4
+SHA256: 387edb3314f00f2236d1a445d646185a00c246b021c64995f0e531a7b1665b98
+Filename: cloud/dVEMKkDyrERLtzWLkdUNnMZ62dsznpu3q9GfTcacIVs=:0/file/移动云ipa库/debs/com.wkk.islandstayx_1.1-3_iphoneos-arm64(1).deb
+
+Package: com.wkk.islandstayx
+Name: IslandStayX
+Description: 消息常驻上岛，一切从简。（仅适用于灵动岛设备）
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64e
+Version: 1.1-3
+Installed-Size: 656
+Size: 135880
+MD5sum: b113da0d99e42d7a49a6b073614620f2
+SHA1: 362332977e5bd67c4b65494f919852da601ef079
+SHA256: d2cd88be8ed72ca87e2d31d5d26aa61d92a4dc963b8fa1d8b8f77687a886fe6a
+Filename: cloud/mP_JObJ0Y2URgDpA1Z48r96pqpgxmXl3q6-rbrdtdvQ=:0/file/移动云ipa库/debs/com.wkk.islandstayx_1.1-3_iphoneos-arm64e(1).deb
+
 Package: com.wkk.keyboardx
 Name: KeyboardX
 Description: 键盘调整。
@@ -1086,6 +1494,74 @@ MD5sum: b7c8d55361ef678c9d35ef23fb889293
 SHA1: 0b18b3affd9131557b7fb8f150cea0a044bf8b17
 SHA256: 2ef078ed6d92acb042be635bc4716674354dfd9587992722594228c82f252117
 Filename: cloud/L4wXSHubGiGZAXhrShNQH-NYDse17n4vWRK94EA3Y6U=:0/file/移动云ipa库/debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e.deb
+
+Package: com.wkk.kunicondance
+Name: KunIconDance
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Installed-Size: 352
+Size: 63436
+MD5sum: 41355865def971b442838f11f6f5940a
+SHA1: 03468a987c87957952bf55248aa182f2fdcf8558
+SHA256: aae13b2a05285d6d6e4066fb1912bc1b9c13af7bdde163cd86352ee99c12477a
+Filename: cloud/W2lyEmMot4U_m9IMCKiThf8LNI7EVDA3PH_FLHqiIXQ=:0/file/移动云ipa库/debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64(2).deb
+
+Package: com.wkk.kunicondance
+Name: KunIconDance
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Installed-Size: 352
+Size: 63360
+MD5sum: bbdd8290550d0fe3a74035b5efd8e236
+SHA1: d988258e7e9e3870d0f0b5cfdeedcfc86c7b0111
+SHA256: 6a1b7e970061b9b67a56fdf0ba0660ec335b02eb55a994be012a03ba0d999f1b
+Filename: cloud/stF2casGOqZOXeRKCd_SdC_4NYOYW0f1VTJ1NbQ0yUk=:0/file/移动云ipa库/debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64e(1).deb
+
+Package: com.wkk.ncrevealrollfix
+Name: NCRevealRollFix
+Description: 修复原生通知中心消息堆叠上滑bug。
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0-2
+Installed-Size: 168
+Size: 4314
+MD5sum: ce07d4187b53c08782e07ac81fe10a36
+SHA1: 4abb87788a8ebde24d41a66d6278d4bb37514948
+SHA256: 0c2391ffa0de1388bf435deca5780108c6b2d2e1b5d3e471906f367a2feaf8d6
+Filename: cloud/DpXZyEisvOBKBmbpRJm8rImqSBz-LKbp5xlSrj9HoyU=:0/file/移动云ipa库/debs/com.wkk.ncrevealrollfix_1.0-2_iphoneos-arm64e(1).deb
+
+Package: com.wkk.ncrevealrollfix
+Name: NCRevealRollFix
+Description: 修复原生通知中心消息堆叠上滑bug。
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0-2
+Installed-Size: 168
+Size: 4274
+MD5sum: 258fbb2e9d71e561262137c731c439f7
+SHA1: 182c235b8a0691e1abd40ac3aaf31135e4ab3708
+SHA256: 4b5ab93de35c841dcde372d3f6fa36a51e7bc5bfc915ffa04d20ea1a5db6006d
+Filename: cloud/H7mNDzfFmZKtjHZ7bs90Ae4A811m1q8HqD0fr0kjKw4=:0/file/移动云ipa库/debs/com.wkk.ncrevealrollfix_1.0-2_iphoneos-arm64e.deb
 
 Package: com.wkk.onestepx
 Name: OneStepX
@@ -1152,6 +1628,74 @@ MD5sum: 69719757c38fec9d8d1723a97f104785
 SHA1: 6abcd6143a1fa2a6f7e0ce0ee6a430be116c1b0c
 SHA256: 443fe8239a691db435fe1e4872e0e6cbdc12d9565b5cecc3ab8a15528cb9b844
 Filename: cloud/M9t8o3DNl0Ru2egLQZgE8PRm5GX6pTcxkL-MwmfQeis=:0/file/移动云ipa库/debs/com.wkk.recordeyex_1.0-5_iphoneos-arm64e.deb
+
+Package: com.wkk.settingsgroupx
+Name: SettingsGroupX
+Description: 插件归类，不必复杂。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.1-4
+Installed-Size: 988
+Size: 176978
+MD5sum: 49e22e6ceff31e26e6d33b55614abf88
+SHA1: cf9d5ee4e986dc34274ded9bfc1071a00ad37c07
+SHA256: e4eabf9dc8767c9b086cd4e19ea20547156b147a7f935ab6e61d37f1aace5a94
+Filename: cloud/bCnQLaFhXsWKAGFGydvMBLiMzBBOmLbMHqKi-e1l5to=:0/file/移动云ipa库/debs/com.wkk.settingsgroupx_1.1-4_iphoneos-arm64(5).deb
+
+Package: com.wkk.settingsgroupx
+Name: SettingsGroupX
+Description: 插件归类，不必复杂。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.1-4
+Installed-Size: 988
+Size: 175050
+MD5sum: 7649a58759c57cdd05e15be570e7eab5
+SHA1: 1833f72fb59245a1c201bfdbcaa088fe6f5a0e47
+SHA256: cf49277af396f527a1d14a79b859bbccfef8e3bd556b187b7333d8b512ec88dc
+Filename: cloud/NERXBdnrwsXm5Me2MHYkYCNGgHIRs-D-me5QZGD8lXM=:0/file/移动云ipa库/debs/com.wkk.settingsgroupx_1.1-4_iphoneos-arm64e(5).deb
+
+Package: com.wkk.settingsgroupx
+Name: SettingsGroupX
+Description: 插件归类，不必复杂。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.1-5
+Installed-Size: 988
+Size: 177618
+MD5sum: 3e167f8bd2369c108b9d7410fc5578d3
+SHA1: 4b464e05d5ddfd8d9884e2a5669fbc535203c645
+SHA256: 879fd1f715527eda35fd05fce73e04351a5ebef0354675e97854b38c47d87b79
+Filename: cloud/e46Ol_Z_H0pzwIPuBM6uhkWUxhJUoquNI1gYbdlS0q0=:0/file/移动云ipa库/debs/com.wkk.settingsgroupx_1.1-5_iphoneos-arm64(3).deb
+
+Package: com.wkk.settingsgroupx
+Name: SettingsGroupX
+Description: 插件归类，不必复杂。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.1-5
+Installed-Size: 988
+Size: 176376
+MD5sum: c346597c0c22408dd9b61d76990c3522
+SHA1: b415e88993f7485495e1c10b29c7f996ab3a72ab
+SHA256: 6f02aa24213b893000aa75a793d67d1cb391591f9205d88e68b95224e944ca0f
+Filename: cloud/w24rwPtzBNfKIAtV9EOK10i88_eK509kolhqIx-9tus=:0/file/移动云ipa库/debs/com.wkk.settingsgroupx_1.1-5_iphoneos-arm64e(3).deb
 
 Package: com.wkk.sileoextensions
 Name: Sileo 扩展
@@ -1222,6 +1766,40 @@ MD5sum: 4cbac8f77e8f110205314356e982a38c
 SHA1: cde9ea566369287c4b218a317939e1500c7a3696
 SHA256: 9c5f883b2a93e624bb6be93b1b80a58b1c1f33b20d376c653f93412215e5a6b8
 Filename: cloud/GZLPb10M17glPmFFj8Oo0upCrmxM8e8P4YDfiGUsMig=:0/file/移动云ipa库/debs/com.wkk.systembox_1.5-8end_iphoneos-arm64e.deb
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: 军刀。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0-2
+Installed-Size: 2428
+Size: 491478
+MD5sum: e72db823a228d49820fe7a00dbf23448
+SHA1: 6c36e28cd34c31c9fe3f57cd6ef69ed07e2bce20
+SHA256: 47e789513466f192c50c407d70144ad7b15019399aba1157ffe6e18ea28ebddd
+Filename: cloud/mbE6IBS27V1IitR5utqsbb0KPLoBkX7uXl8knuPo7G4=:0/file/移动云ipa库/debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: 军刀。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.0-2
+Installed-Size: 2412
+Size: 489206
+MD5sum: 388af82d694465cca6c745b634bf4dbf
+SHA1: c68dc69454c80b8d72b612d03e9388a5c5e3ab99
+SHA256: 1f2409f40705f9cd1214540012d849d086a374d9a2e6a3fa063c616baaac3a5b
+Filename: cloud/xgMMysxljF0mHrQETEMq8nTNvO1wkt4ZiXYWBVI_gkk=:0/file/移动云ipa库/debs/com.wkk.systembox_2.0-2_iphoneos-arm64e.deb
 
 Package: com.xuancaiqipao
 Name: 俊仔の炫彩气泡
@@ -1425,6 +2003,74 @@ SHA1: a4038afe4e2cb9e12adf75d10e5099e26ea8f803
 SHA256: e371083d58adb1214d024cc11740f22e2243a308dfe113db7667f34e9172999e
 Filename: cloud/ZzWTpXB6fux8zUImp8xHlQw6vgu6GzL1N9G5qxB5qhs=:0/file/移动云ipa库/debs/cornerfanx_1.1-7_iphoneos-arm64e.deb
 
+Package: com.wkk.cornerfanx
+Name: CornerFanX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64
+Version: 1.1-9
+Installed-Size: 748
+Size: 108760
+MD5sum: a567eec9defe61e27a22237331427ba8
+SHA1: 66b4deeb2b431952e2312f4b57224c7fe1d9337c
+SHA256: 3ba037c3fb270b751d29ee077eec92a906346eb5a8850d83658a778ddd133b4a
+Filename: cloud/cyMOCczswAOTXIhJoKHmaikmE6EQdphrlqj4ZwRPNus=:0/file/移动云ipa库/debs/cornerfanx_1.1-9_iphoneos-arm64.deb
+
+Package: com.wkk.cornerfanx
+Name: CornerFanX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64e
+Version: 1.1-9
+Installed-Size: 748
+Size: 108658
+MD5sum: ffd1578a10b38ba8b055392def52b568
+SHA1: 49f1dcf4a1bab290d6c601573188c572fd40eea1
+SHA256: 1ab1b3016928c63a823187da29a84f9f0e6f030d03dab46f85fd22a9dcbe7274
+Filename: cloud/HhC5u2ng9wL3NZKgoiVJlbLTgl3OPnU-qWNGlqh4x4I=:0/file/移动云ipa库/debs/cornerfanx_1.1-9_iphoneos-arm64e.deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0-3
+Installed-Size: 864
+Size: 115492
+MD5sum: 87787e97093bd5450f78ec676482cabe
+SHA1: 681f1f3482c9b1f1da756f8a4be011a559a85bfe
+SHA256: fc1bd17ab66a8a945bcf513701428a0164ca7782a94fc6785c13f7dd12d9a47f
+Filename: cloud/K5iNfDv0QfKWp7pNlAYYpJpEFC5rEB_CpwTASMGpcEU=:0/file/移动云ipa库/debs/dialguardx_1.0-3_iphoneos-arm64.deb
+
+Package: com.wkk.dialguardx
+Name: DialGuardX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0-3
+Installed-Size: 848
+Size: 113044
+MD5sum: bb1caf5818889daa088e090a4fcd6052
+SHA1: 7f0651a6c10edc272534f95bb9208f86a29a9085
+SHA256: 222229ca02b2273589580b31f541969a57b59637327bd8db577d7c81135cd6ef
+Filename: cloud/7k8V8jfnnx8YB5SaVf4nddwAbz3QK5R_RoUbr4TwD2o=:0/file/移动云ipa库/debs/dialguardx_1.0-3_iphoneos-arm64e.deb
+
 Package: com.wkk.driftx
 Name: DriftX
 Description: 锁屏特效，效果任选，无用请卸载。
@@ -1519,6 +2165,40 @@ SHA1: 1d9a20ebf931a0262de065a1ce3390298a98f7ff
 SHA256: 635a550f2276f23878688e90790e4e7892f5b43bc2b8002e08a43a1a62ff7dd0
 Filename: cloud/y-QF_-iX1uU-9oAa05CLWU8yo4MZk3TwAk0Izt2nqj0=:0/file/移动云ipa库/debs/glasssuitex_1.5-6_iphoneos-arm64e.deb
 
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64
+Version: 2.0-7
+Installed-Size: 7528
+Size: 2587666
+MD5sum: 5d3bbd6ce97de07c5be1d977ee650eca
+SHA1: b1a7da5c1adcc92547a89cc2d9d894011de57d30
+SHA256: a7d94c6187113f324602484bd22f2527c942a5d3f89401d40a792f85f89f252a
+Filename: cloud/oPjXZ6glD9gy8LQPyMt0ix0YxzHY06hqyj-er4AXkx0=:0/file/移动云ipa库/debs/glasssuitex_2.0-7_iphoneos-arm64.deb
+
+Package: com.wkk.glasssuitex
+Name: GlasscapeX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 2.0-7
+Installed-Size: 7560
+Size: 2588652
+MD5sum: 9f70498be2db15a3d099a44c197f28af
+SHA1: ed112051142e89735d5f5eb10cf91d40cdfb75b0
+SHA256: 57d2c462fbc25d5a474590746cd5dc4888d14df0c71ad8911dc4c2647aa39861
+Filename: cloud/gPoAFnzyZSsXyEB_k_5-yquwL46K75_SakSfEPM6du8=:0/file/移动云ipa库/debs/glasssuitex_2.0-7_iphoneos-arm64e.deb
+
 Package: com.wkk.islandstayx
 Name: IslandStayX
 Description: cool
@@ -1587,6 +2267,40 @@ SHA1: cb4fa5fbe7a9b0730e79f6bfb1e38a6bf7084614
 SHA256: c2e6652c5d221ad2b8eee4b3d24204e2a557257d2a849f266cb96c411c891085
 Filename: cloud/QjSkW1N2v9jgtlchhb-XDzX9XSOUDsoJZrtt9wMGbo8=:0/file/移动云ipa库/debs/keyboardx_1.2-2end_iphoneos-arm64e.deb
 
+Package: com.wkk.keyboardx
+Name: KeyboardX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.3-2
+Installed-Size: 672
+Size: 95350
+MD5sum: 2d6506e32804c20e5ffa965a572790f0
+SHA1: 05eab6c41915d02146c76281baa6751e8d86806a
+SHA256: 1b8a0777adcd652795a84ad99ec2afad0a75a796e59ada69425498d83ddd43ca
+Filename: cloud/2vmCy2HN2xg8ekref8bV9Ct8IlUQdXSO4MUcccAyd2Y=:0/file/移动云ipa库/debs/keyboardx_1.3-2_iphoneos-arm64.deb
+
+Package: com.wkk.keyboardx
+Name: KeyboardX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.3-2
+Installed-Size: 672
+Size: 94098
+MD5sum: b3befcb5f886de1314b8f15f0489e948
+SHA1: b04eb1aa5572ef88f55eb038356356056bb22c73
+SHA256: c1bfcebf45010079c8842c2997804211fd661785629fe42cdcedaa1ead0669ce
+Filename: cloud/Ay2DBXQXCChnj4UBXaE0a6F5UsG4m_GmzLD6XJnkHTQ=:0/file/移动云ipa库/debs/keyboardx_1.3-2_iphoneos-arm64e.deb
+
 Package: com.wkk.keytoolsx
 Name: KeyToolsX
 Description: cool
@@ -1620,6 +2334,74 @@ MD5sum: 9cf67d5bfdbe80c1e28ffa45843b709f
 SHA1: f57428c9f813bf499cbd46944800d7e6bc556658
 SHA256: a2e864bbb00b7a3377e168ba6b8198f8bf62604de7c2219894b173d8c6e2192f
 Filename: cloud/OQFqvshurTZMdySKxortofwyGXyj_cE_kZFlxK3DIe8=:0/file/移动云ipa库/debs/keytoolsx_1.1-4_iphoneos-arm64e.deb
+
+Package: com.wkk.keytoolsx
+Name: KeyToolsX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.1-5
+Installed-Size: 9980
+Size: 2518032
+MD5sum: c1cd4e7180dc968b0a8c371159a5a35e
+SHA1: 2daa454b643319a42b1370654d7c4af94c13329d
+SHA256: 752b03ed6845fa6d8ef5c2161a0fe47c30175daed67eeb9d391f13ed8611044d
+Filename: cloud/S36fMvh06feaSx4xI2R8VWGIch1DtZsy6slQlbfBgVE=:0/file/移动云ipa库/debs/keytoolsx_1.1-5_iphoneos-arm64.deb
+
+Package: com.wkk.keytoolsx
+Name: KeyToolsX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.1-5
+Installed-Size: 9980
+Size: 2517532
+MD5sum: 6a12b6208831b82e76a462fded345c6c
+SHA1: b9fb04849e399c8c7b7288ca40d92cc77814a696
+SHA256: 4502520c0b5f20bafdc2da434d99909d4bee2c28ba4cb058e7f3118106c4cdc6
+Filename: cloud/i4IFcUI-UwaVtJibg8bfnemSzSGZlLSsTcg09CSnTnw=:0/file/移动云ipa库/debs/keytoolsx_1.1-5_iphoneos-arm64e.deb
+
+Package: com.wkk.lyricislandx
+Name: LyricIslandX
+Description: 歌词上岛，精致细节。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.0-4
+Installed-Size: 564
+Size: 78886
+MD5sum: feb7a0e16c27757b404c5cd883e14c4f
+SHA1: 16387d42f0cfe4940cc0a8a0962f5a1c6d65e63a
+SHA256: f604eb722d299771fdf30df5f8d529dd33c269d4fc569b96510f3d37ffea3a45
+Filename: cloud/dtpeglXql9QdwQiyKtZaaE9ZqoVKR47Sbwu_SXTsqeM=:0/file/移动云ipa库/debs/lyricislandx_1.0-4_iphoneos-arm64.deb
+
+Package: com.wkk.lyricislandx
+Name: LyricIslandX
+Description: 歌词上岛，精致细节。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 1.0-4
+Installed-Size: 564
+Size: 78854
+MD5sum: deb175ab2f66fac47279cda11123f593
+SHA1: 56bef38646c6d58e0e48e22e0073021035227de4
+SHA256: bb3e469ca25a314cc07dcfc4b19012f8b1b96a48e76f52e43dd675de3f8ca82c
+Filename: cloud/K9_F7ftJWrxzZQ9CdW7clpXhuyszovUMasT21mm1pLk=:0/file/移动云ipa库/debs/lyricislandx_1.0-4_iphoneos-arm64e.deb
 
 Package: com.wkk.modelx
 Name: ModelX
@@ -1723,6 +2505,40 @@ SHA1: 7200159ed6c2a51e68a0b2b85169ceb580d4925f
 SHA256: f9ab085b97460a0c8fb02c13d053581671bab0e86eb0f4a70d44e44e071cb52c
 Filename: cloud/MyGuwOswY0KXDURU44B2aU8EMxE9vBzKloIEWuuPk3c=:0/file/移动云ipa库/debs/onestepx_1.4-0_iphoneos-arm64e.deb
 
+Package: com.wkk.onestepx
+Name: OneStepX
+Description: 手势插件，掌控随心。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64
+Version: 1.4-1
+Installed-Size: 1396
+Size: 208212
+MD5sum: 835e91f64b0a5f49f84ea43e4233f6cd
+SHA1: 6e962b6e13444cbad248e15bf1ac8efa41b649d7
+SHA256: 321fd4d883fef24e8f19ee34561dc38ed276392a8331e0d3ef4fb1c99def8ac3
+Filename: cloud/nwZZnaaFVAeP4bQW0ise0Sbb-kH5aQWzx-HwQ1To3iw=:0/file/移动云ipa库/debs/onestepx_1.4-1_iphoneos-arm64.deb
+
+Package: com.wkk.onestepx
+Name: OneStepX
+Description: 手势插件，掌控随心。
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64e
+Version: 1.4-1
+Installed-Size: 1396
+Size: 205912
+MD5sum: f45047ef94482f834063c9812ad4f4ed
+SHA1: 6c1ddebe22141d95a1b84fa777c343d8a5793f8c
+SHA256: f140d27fcc977648dbe3af71d963142ef860a1d1dec0cde0178ee4f667e87bb1
+Filename: cloud/vFegmg_6JJd4eVI2pNTnekHPU68eL1rn55SGVPXWpOA=:0/file/移动云ipa库/debs/onestepx_1.4-1_iphoneos-arm64e.deb
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-15
@@ -1774,6 +2590,40 @@ SHA1: 281d91b18bf947ee1d42c6832d42589a6a2605b4
 SHA256: 827942d67b7c19786c374f2a3ab637d2f791013e0b8c6a35a98ad6dec44b2e02
 Filename: cloud/zx2fQtmvRHvm1yAKk5a-HDAMhozrito1J_8wiS-1pYY=:0/file/移动云ipa库/debs/recordeyex_1.0-9_iphoneos-arm64e.deb
 
+Package: com.wkk.recordeyex
+Name: RecordEyeX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.1-0
+Installed-Size: 720
+Size: 114230
+MD5sum: f7b461da9c556b8e117224f84a7c729c
+SHA1: c36b1c67d438c0a16d9c5b2d526e3669605e4682
+SHA256: 176b8bf64b97d6e0111565f9bc55bfa5e5eab1314161731e8980221dc48d193a
+Filename: cloud/peax4grPHqSVaL4aNkP8EDrkcTHapcV_uaGOJ_sKonE=:0/file/移动云ipa库/debs/recordeyex_1.1-0_iphoneos-arm64.deb
+
+Package: com.wkk.recordeyex
+Name: RecordEyeX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.1-0
+Installed-Size: 720
+Size: 112418
+MD5sum: b0c1ae65b3456a4e88bdfcee18ca11f7
+SHA1: 10ac1789db66344be1c7e02cd270d80c9b7f8d80
+SHA256: 10a927794004ddaa5f5f8273162ced51bf212b85b6d6afa977ad58df81e081f7
+Filename: cloud/KtoIwi_CrpMfgcZK4pl9mk-KCvsY7YKMF2kz69Q0Pes=:0/file/移动云ipa库/debs/recordeyex_1.1-0_iphoneos-arm64e.deb
+
 Package: com.wkk.settingsgroupx
 Name: SettingsGroupX
 Description: cool
@@ -1807,6 +2657,40 @@ MD5sum: d02d2eb7a6d595786c33b6a1d9910a28
 SHA1: 9e091000d6e373d907966d5a8aa3d84f0a005c11
 SHA256: 900b8e4a8cd044b3a9909779944bcb569bd0f6d94bb4ff9c8de30ad4f3fc9a41
 Filename: cloud/Idx0J9N9sV6mADvcBCfWh_W92m2a3wPigBp4woPbl_c=:0/file/移动云ipa库/debs/settingsgroupx_1.0-6_iphoneos-arm64e.deb
+
+Package: com.wkk.settingsgroupx
+Name: SettingsGroupX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.1-3
+Installed-Size: 972
+Size: 170878
+MD5sum: 1d54bfa6c908758f6100b5c57068fd6b
+SHA1: e535d8d5bbd4c3338b9fdd3a509550d500f7a2e1
+SHA256: 20778f50e2ba9f243ebecd92080de92326d6f1c01f30d3e17f1187b02a365a0b
+Filename: cloud/CekBzAhVwk_ThwTV3vC2IDAHhdj_q-mSbR8wsKfSmbA=:0/file/移动云ipa库/debs/settingsgroupx_1.1-3_iphoneos-arm64.deb
+
+Package: com.wkk.settingsgroupx
+Name: SettingsGroupX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.1-3
+Installed-Size: 972
+Size: 170392
+MD5sum: 43de09ea042a48083951a88cb31c58d7
+SHA1: 61e6be6ecfccfd2976f846463b72b3ffcc91698d
+SHA256: 779036f6eaf7eb22cdadf747fbc5999f6b9ede85d3f79ad67e56c06ce1647237
+Filename: cloud/bfme4LztoiBRjhVxK5YEEMNo-9psN56YeRbGA9Zwyug=:0/file/移动云ipa库/debs/settingsgroupx_1.1-3_iphoneos-arm64e.deb
 
 Package: com.wkk.sileoextensions
 Name: Sileo 扩展
@@ -1842,6 +2726,40 @@ SHA1: ff5ab8927cfd3a50f2aa5027a009671c89696180
 SHA256: 10b5350ad13df2d0ab1ad3e447c6b75d22d3fc291164f46571b8b76f6088b9aa
 Filename: cloud/XhY7tqIJbRB0Vo0vWlMYZxIlGOifzdxXbj1jiiToYVE=:0/file/移动云ipa库/debs/sileoextensions_1.0-5_iphoneos-arm64e.deb
 
+Package: com.wkk.sileoextensions
+Name: Sileo 扩展
+Description: 禁用黄字提醒/禁用商店分割线/禁用源自动刷新/软件源置顶/软件源搜索/安装包下载/单包直接安装与卸载/更新项忽略/软件源打码/备份与恢复/隐藏已安装依赖/插件热开关/插件加备注/插件长截图/详情页翻译
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64
+Version: 1.1-7
+Installed-Size: 1088
+Size: 221820
+MD5sum: 373b3cea02a6958a4fd7ea2902445156
+SHA1: 21bbacb9acbddbab9262d8b97247dd1406ffd8b5
+SHA256: 6b1944c9728f47de19a15120e8da0351db5cfa8c255a5e3ac5a6dbe3d186a2c0
+Filename: cloud/IyBHWzXCbEwaSGqeZywGJtuuCsRvqCC94ncQenkLtew=:0/file/移动云ipa库/debs/sileoextensions_1.1-7_iphoneos-arm64.deb
+
+Package: com.wkk.sileoextensions
+Name: Sileo 扩展
+Description: 禁用黄字提醒/禁用商店分割线/禁用源自动刷新/软件源置顶/软件源搜索/安装包下载/单包直接安装与卸载/更新项忽略/软件源打码/备份与恢复/隐藏已安装依赖/插件热开关/插件加备注/插件长截图/详情页翻译
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64e
+Version: 1.1-7
+Installed-Size: 1088
+Size: 221782
+MD5sum: 80ade5cc4dfa7812954ae9c9cc2a4cc9
+SHA1: 98405623b63a0a9f7485f6e8e9c12c208fbeae06
+SHA256: 94df26910ef7bd7dd59383639167dd8076a71451cb7fc0740fffef71696cf81d
+Filename: cloud/rQPqixCOyO-xJhXR0LjsLi-CCmPttFaboB9Ln0jzFYo=:0/file/移动云ipa库/debs/sileoextensions_1.1-7_iphoneos-arm64e.deb
+
 Package: com.wkk.sparkx
 Name: SparkX
 Description: cool
@@ -1876,6 +2794,40 @@ SHA1: ab66a849b24871885fd4358c9c53425ca2b828cc
 SHA256: ba6d263500eb6fec4f2d0820c31b3aa4b0059bfe01145a723c1fa9813a4b0415
 Filename: cloud/HBSCTmfAcE9ay-rCME1ZOABCAY2Q7z3siU2p_bDgVj0=:0/file/移动云ipa库/debs/sparkx_1.1-6_iphoneos-arm64e.deb
 
+Package: com.wkk.sparkx
+Name: SparkX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64
+Version: 1.1-7
+Installed-Size: 9212
+Size: 2239518
+MD5sum: f74a6682e79361eda1ca44319ba96332
+SHA1: 43e93a5f263a53b8f398337719b811db119a8f02
+SHA256: c99c713faca4b4f2968b67d70d9e64def521f92fa85d0e6b8125541704d6aead
+Filename: cloud/3hE2ZA8HPu0gw6J_fVA9ucn7jYOxml8ksgxuwt7neHw=:0/file/移动云ipa库/debs/sparkx_1.1-7_iphoneos-arm64.deb
+
+Package: com.wkk.sparkx
+Name: SparkX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Architecture: iphoneos-arm64e
+Version: 1.1-7
+Installed-Size: 9212
+Size: 2239090
+MD5sum: 3ec023cf46edd5c8842d16d1c5616c91
+SHA1: 672d744056f47d3511335a71484811eabfee37cc
+SHA256: 01b3a4550b7e0535acea23569854e102c0019535edb7e58084e8066ebe5c5570
+Filename: cloud/AOpq9Fioajm046K3MjmWixfb9_UdefDJ3Vlgo1Q7VPI=:0/file/移动云ipa库/debs/sparkx_1.1-7_iphoneos-arm64e.deb
+
 Package: com.wkk.systembox
 Name: SystemX
 Description: cool
@@ -1909,6 +2861,40 @@ MD5sum: 7ee3387dfaec669478acfcfa6b554ea9
 SHA1: 254ffbfae7aad81dbfe24286413d2ba9711d9cd1
 SHA256: f405d8d669dec95d99fa982cf3d96b2701b7a96c347000a11fd75b60e58c9076
 Filename: cloud/aioxOm_md9RwnC9FZKxzhaK19Ra6wwbXLEgmL77q4iY=:0/file/移动云ipa库/debs/systembox_1.8-3_iphoneos-arm64e.deb
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.0-1
+Installed-Size: 2428
+Size: 491266
+MD5sum: 9f45a9f2831d73a11bb58a124315be99
+SHA1: 607f3d6951093af3a709da309144c268285c34be
+SHA256: 0f6fe74ae215abed74c705c5712c951155314fda6ffb1128dd5e6506d8bcf28f
+Filename: cloud/iDH-zgdobPIkjIBOCDgfT0yBIRXNIYGwyYZJQbRGNUs=:0/file/移动云ipa库/debs/systembox_2.0-1_iphoneos-arm64.deb
+
+Package: com.wkk.systembox
+Name: SystemX
+Description: cool
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.0-1
+Installed-Size: 2412
+Size: 488136
+MD5sum: 4ea3d5403a6caa1279a82bd10bc644d7
+SHA1: 206ecdf6deb5bfc7bf65fbc188df21a49d3af5a4
+SHA256: 73ae28665e9a87fe60121c2cca6cdebbd1026ac48f76f2c060953df607cf8ae3
+Filename: cloud/Mq3Fy7vPpSrrN8uGHNjEPr86B8z_h2L8n6HoEDn_mpw=:0/file/移动云ipa库/debs/systembox_2.0-1_iphoneos-arm64e.deb
 
 Package: xyz.cypwn.akara.rootless
 Architecture: iphoneos-arm64e
