@@ -157,6 +157,23 @@ SHA1: e0db9307a5796b9cb890041b06bb34328e7a2541
 SHA256: d0aa3fb814fc189836fdde476ef6aba3332aa64e6019b6d98b33636d6ecbb6af
 Filename: cloud/J4GR_PP4BUmMppsXQhpee_EhDzJiQmu4Zd1ml7o780M=:0/file/移动云ipa库/debs/VPN-Switch_3.0_Rootless.deb
 
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.6
+Installed-Size: 696
+Size: 214148
+MD5sum: 978b71479d660dbf922efb1ccf326269
+SHA1: 4a3d5458df1d69bed28935835dd602acea4b1aa0
+SHA256: 39bdf9beebe7a01d1199e5140855f087c1a5154a43ecfe2c0f6f89f88a1c6a94
+Filename: cloud/ng_o7yHowJtdgdFLVuhN3EYtMg3VVRKacjtKko_g6Z4=:0/file/移动云ipa库/debs/VPN切换_3.6_rootless.deb
+
 Package: com.yechen.ccplayer
 Section: Tweaks
 Installed-Size: 2048
