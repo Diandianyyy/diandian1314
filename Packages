@@ -88,6 +88,31 @@ SHA1: 719fafc0b2e09bf44b465e2c1a1f9e8dd93e0eb9
 SHA256: cc514e8feef3692a1557be6f904337ef10baa29c1e1c2910f2031fe51a16cef1
 Filename: cloud/kn04aPucAayobt2yhjlvKY0tI7av6SM9FLsNFpkp_Qo=:0/file/移动云ipa库/debs/QQRainbowCandy_1.58_rootless_iphoneos-arm64.deb
 
+Package: local.qqallinone.control
+Name: QQ彩虹糖
+Version: 9.3.78-1.86
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Author: Hao
+Section: Tweaks
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.86：修复一些已知问题。
+Size: 1835008
+MD5sum: 7396f31bf0d42b8c85981be22fa46ff0
+SHA1: 856f3d79287c4ee100e0a250928281221645e445
+SHA256: 0bd42002cbf1d930289fa67ea6a4ce01f28bbfd072af62fa88c681e652198566
+Filename: cloud/WmgmHfP8AiKQn-Q8rW2pMhQbIZWe9Cfr9Js-SDRCIzA=:0/file/移动云ipa库/debs/QQRainbowCandy_1.86_rootless_iphoneos-arm64.deb
+
 Architecture: iphoneos-arm64e
 Package: com.wkk.quickprefs
 Name: QuickPrefs
@@ -415,6 +440,24 @@ MD5sum: aac68325377dbffabb2c17c428045db2
 SHA1: 02899ab3ca47bd63c55d54833710ec467221b226
 SHA256: 26c43d21631de9e4febc4cbc69dfb0e559772720a5ebdd6e30cf0dbad27c3258
 Filename: cloud/rRfgY8Ap4KAPioZhSEt7mqYhu9AHc6e3rIzOOjKq8UA=:0/file/移动云ipa库/debs/com.binglanqjsy.deb_4.1.7-end_iphoneos-arm64.deb
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.6
+Installed-Size: 696
+Pre-Depends: rootless-compat(>= 0.9)
+Size: 257002
+MD5sum: 650c98697a9d4cf4e69904cf40c702f2
+SHA1: 4a9118fabb6b650d64b5c3422a1648e2e669dc95
+SHA256: 24a36cbb775c0783a8bd5b1d781c47dd151c7d9545a75de36478a2b0d834391b
+Filename: cloud/XcahZiBGDQSQoga3bbbMmRiDUyuNEof6A81PLk6cZB0=:0/file/移动云ipa库/debs/com.brkr1.tweaks.betterccvpn_3.6_iphoneos-arm64e.deb
 
 Package: com.codex.ccplayer
 Section: 夜辰的插件
