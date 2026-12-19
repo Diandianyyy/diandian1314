@@ -3077,3 +3077,19 @@ SHA1: 82016a6cc9bbd88c3b6d5face3374a848189faf0
 SHA256: c99f7dbc4bd72cf14f3c27a4801547d3f868b6189f5d89d6df5d24a356eb5a45
 Filename: cloud/KU0Eyt9YJ0odAOVwcjvRZOEPP9uEHh1w4E2jdOdeztw=:0/file/移动云ipa库/debs/相册增强-arm64_1.deb
 
+Package: com.boli
+Name: 航の玻璃
+Description: 自用
+Maintainer: 航
+Author: 航
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 0.0.3-1+debug
+Installed-Size: 6288
+Size: 1664134
+MD5sum: e55ae28fc787a8648e429e5e19746a4f
+SHA1: b28e7518da96889dbb2eb194fb16245d0f8b7fd1
+SHA256: 4cde5ec1b794d4495ae8360db1f7cf3c244b9b7bff15200b5cd53505243b897e
+Filename: cloud/ONuRsTO18ED0zC50eazHSduQR8rEUdOCRFIrX_e3TCE=:0/file/移动云ipa库/debs/航の玻璃5.1-arm64.deb
+
