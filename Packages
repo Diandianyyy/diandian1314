@@ -3007,6 +3007,22 @@ SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
 SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
 Filename: cloud/FV3l3qwazM_dOYxTbRcORVYqep5icjBPtQ1pEENZUzY=:0/file/移动云ipa库/debs/全局水印Lite-RootLess.deb
 
+Package: com.j.filehub
+Name: 微信文件中转站
+Description: 群文件、群照片、群视频监控，指定某群某人，屏幕边缘的拉手，点一下或向左一划都能呼出，消息在这里汇集着看，不用回群里翻，点某一条可直接跳到原群那条消息。附带一些小功能。
+Maintainer: J & 来了老弟
+Author: J & 来了老弟
+Section: VX Tweaks
+Depends: mobilesubstrate | ellekit
+Architecture: iphoneos-arm64
+Version: 2.7.4
+Installed-Size: 1356
+Size: 411620
+MD5sum: 0500e98d1b962572aec02b791aa81ad0
+SHA1: d9d83870b3805acfcc62b5800289289e260a90db
+SHA256: 96cca07a39a7ebd055124fecea45ef43dd08139c0f0d15cdab085692f4d3ff9b
+Filename: cloud/_wwpL6le0KwFjHcuSm5ca4fvRg5ukBrcbWLKAB03590=:0/file/移动云ipa库/debs/微信监控文件中转站_2.7.4_-arm64.deb
+
 Package: com.taoxi.ccrescale
 Name: 控制中心缩放
 Description: 整体缩放控制中心并保持原比例居中显示
